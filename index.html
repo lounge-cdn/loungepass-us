@@ -1,253 +1,95 @@
+<?xml version="1.0" encoding="UTF-8" ?>
 <!DOCTYPE html>
-<html lang="en">
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsVersion='3' expr:dir='data:blog.languageDirection' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
 <head>
-  <meta charset="UTF-8" />
-  <meta name="p:domain_verify" content="89ba036d3f67acd196af89f735f56457" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <meta name="description" content="Tonight's Live Rooms — Instant Mobile Access. Fast HD photo previews for 18+ visitors with zero downloads." />
-  <meta name="rating" content="adult" />
-  <meta name="theme-color" content="#09070d" />
-  <title>Lounge Pass — Tonight's Live Rooms (18+)</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <style>
-    body {
-      background-color: #09070d;
-      color: #f4f4f5;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      margin: 0;
-      padding: 0;
-      overflow-x: hidden;
-    }
-    .no-scrollbar::-webkit-scrollbar { display: none; }
-    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-  </style>
+  <meta charset='utf-8'/>
+  <meta content='width=device-width, initial-scale=1' name='viewport'/>
+  <title>NightLive18 — Delbra &amp; Late Night Rooms</title>
+  <meta content='After-hours creator rooms, quick previews, and live sessions with Delbra.' name='description'/>
+  <link href='https://nightlive18.blogspot.com/' rel='canonical'/>
+  <b:skin><![CDATA[
+    :root { --bg:#0b0c10; --card:#191d28; --text:#f5f7fb; --muted:#9aa3b2; --accent:#f43f5e; --line:rgba(255,255,255,.08); }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--text); }
+    .wrap { max-width:980px; margin:0 auto; padding:16px 16px 48px; }
+    .nav { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:10px 14px; border:1px solid var(--line); border-radius:14px; background:#141720; }
+    .brand { font-weight:700; }
+    .btn { border:1px solid var(--line); background:transparent; color:var(--text); padding:8px 12px; border-radius:10px; font-weight:600; cursor:pointer; }
+    .btn-primary { background:var(--accent); border-color:transparent; color:#fff; }
+    .hero { margin-top:16px; border:1px solid var(--line); border-radius:18px; padding:18px; background:#141720; }
+    h1 { margin:8px 0; font-size:1.55rem; }
+    .lead { margin:0 0 14px; color:var(--muted); }
+    .sec-head { margin:22px 0 12px; display:flex; align-items:center; justify-content:space-between; }
+    .pager { display:flex; gap:8px; }
+    .page-btn.active { background:var(--text); color:var(--bg); }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+    .card { border:1px solid var(--line); border-radius:14px; overflow:hidden; background:var(--card); cursor:pointer; }
+    .card img { display:block; width:100%; aspect-ratio:4/5; object-fit:cover; background:#1e2230; }
+    .meta { padding:10px 12px; }
+    .name { font-weight:700; font-size:.92rem; }
+    .line { color:var(--muted); font-size:.78rem; margin-top:3px; }
+  ]]></b:skin>
 </head>
-<body class="bg-[#09070d] text-zinc-100 min-h-screen">
-
-  <!-- Minimal 18+ Pass Gate -->
-  <div id="age-gate" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-md p-4">
-    <div class="w-full max-w-sm rounded-3xl bg-[#120e1a] border border-white/15 p-6 text-center space-y-4">
-      <div class="inline-flex px-3 py-1 rounded-full bg-rose-500/20 border border-rose-500/40 text-rose-300 text-xs font-bold">18+ LOUNGE PASS</div>
-      <h2 class="text-xl font-extrabold text-white">Confirm Age to Enter</h2>
-      <p class="text-xs text-zinc-300 leading-relaxed">Instant mobile previews for adults 18+. No app install required.</p>
-      <div class="space-y-2">
-        <button id="age-confirm" type="button" class="w-full py-3 rounded-xl bg-gradient-to-r from-rose-500 to-fuchsia-600 text-white font-bold text-sm hover:opacity-95 transition">
-          Enter Lounge (18+)
-        </button>
-        <a href="https://www.google.com" rel="noopener noreferrer" class="block w-full py-2.5 rounded-xl bg-white/5 border border-white/10 text-zinc-400 text-xs font-semibold hover:text-white transition">
-          Exit
-        </a>
+<body>
+  <b:section id='main' showaddelement='yes'/>
+  <div class='wrap'>
+    <nav class='nav'>
+      <div class='brand'>NightLive18</div>
+      <div>
+        <button class='btn' data-split-cta='1' type='button'>Log In</button>
+        <button class='btn btn-primary' data-split-cta='1' type='button'>Sign Up</button>
+      </div>
+    </nav>
+    <section class='hero'>
+      <div>Delbra · After Hours</div>
+      <h1>Delbra is live in the late-night lounge.</h1>
+      <p class='lead'>Quick room previews, warm lighting check-ins, and open seats.</p>
+      <button class='btn btn-primary' data-split-cta='1' type='button'>Enter Delbra’s Room</button>
+    </section>
+    <div class='sec-head'>
+      <strong>Active Room Previews</strong>
+      <div class='pager'>
+        <button class='btn page-btn active' data-page='1' type='button'>1–4</button>
+        <button class='btn page-btn' data-page='2' type='button'>5–8</button>
       </div>
     </div>
+    <section class='grid' id='room-grid'></section>
   </div>
-
-  <!-- Top Bar -->
-  <header class="sticky top-0 z-40 bg-[#09070d]/90 backdrop-blur-md border-b border-white/10">
-    <div class="max-w-xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
-      <div class="flex items-center gap-2">
-        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-        <span class="font-extrabold text-sm tracking-tight text-white">LOUNGE<span class="text-rose-500">PASS</span></span>
-        <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-white/10 text-zinc-300">US &bull; 18+</span>
-      </div>
-      <a href="#" target="_blank" rel="nofollow sponsored noopener noreferrer" class="js-smartlink px-3.5 py-1.5 rounded-full bg-rose-500 hover:bg-rose-400 text-xs font-bold text-white transition">
-        Continue
-      </a>
-    </div>
-  </header>
-
-  <main class="max-w-xl mx-auto px-4 py-6 space-y-6">
-
-    <!-- Hero Pass -->
-    <section class="rounded-3xl border border-white/10 bg-gradient-to-b from-[#1d0f24] to-[#0e0b14] p-5 space-y-4">
-      <div class="space-y-1.5">
-        <p class="text-[11px] font-bold uppercase tracking-wider text-rose-400">Private Mobile Access</p>
-        <h1 class="text-2xl sm:text-3xl font-extrabold leading-tight text-white">
-          Tonight's Live Rooms &mdash; Instant Mobile Access
-        </h1>
-        <p class="text-xs sm:text-sm text-zinc-300">
-          Fast previews for 18+ visitors. No downloads, no wait.
-        </p>
-      </div>
-
-      <!-- Featured Photo Preview Stage -->
-      <div id="stage-wrap" data-room-card="1" class="relative aspect-video rounded-2xl overflow-hidden bg-gradient-to-br from-rose-900/60 via-[#1a0b1f] to-[#0b0910] border border-white/10 cursor-pointer group">
-        <img id="stage-img" src="p1.jpg" alt="Room #1 Preview" class="w-full h-full object-cover transition duration-500 group-hover:scale-105" />
-        <!-- Overlay Gradient -->
-        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-black/25 pointer-events-none"></div>
-        <!-- Live Badge -->
-        <div class="absolute top-3 left-3 flex items-center gap-1.5 pointer-events-none">
-          <span class="inline-flex items-center gap-1 text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-rose-500 text-white shadow">
-            <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span> LIVE
-          </span>
-          <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-black/60 text-zinc-200 border border-white/10">HD</span>
-        </div>
-        <!-- Center Play Icon Overlay -->
-        <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
-          <div class="w-14 h-14 rounded-full bg-black/50 border border-white/25 flex items-center justify-center text-white text-xl backdrop-blur-sm group-hover:scale-110 transition">
-            &#9654;
-          </div>
-        </div>
-        <!-- Bottom Caption -->
-        <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-[11px] text-zinc-200 pointer-events-none">
-          <span id="stage-creator" class="px-2.5 py-0.5 rounded-full bg-black/60 backdrop-blur-sm font-semibold">Luna_Live</span>
-          <span id="stage-viewers" class="px-2.5 py-0.5 rounded-full bg-black/60 backdrop-blur-sm">1,248 watching</span>
-        </div>
-      </div>
-
-      <div class="flex flex-col sm:flex-row gap-2.5">
-        <a href="#" target="_blank" rel="nofollow sponsored noopener noreferrer" class="js-smartlink flex-1 text-center py-3.5 px-5 rounded-2xl bg-gradient-to-r from-rose-500 to-fuchsia-600 text-white font-extrabold text-sm shadow-lg shadow-rose-500/25 hover:opacity-95 transition">
-          Continue to Live Room
-        </a>
-        <button id="next-room" type="button" class="py-3.5 px-4 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/15 text-xs font-bold text-white transition">
-          Switch Room
-        </button>
-      </div>
-
-      <p class="text-[11px] text-zinc-400 text-center">
-        18+ only &bull; Mobile-ready &bull; Direct partner access
-      </p>
-    </section>
-
-    <!-- Quick Room Switcher -->
-    <section class="space-y-2.5">
-      <div class="flex items-center justify-between">
-        <h2 class="text-xs font-bold uppercase tracking-wider text-zinc-400">Active Rooms</h2>
-        <span id="active-room-label" class="text-[11px] text-emerald-400 font-semibold">Room #1 &bull; Luna_Live</span>
-      </div>
-      <div id="room-pills" class="flex gap-2 overflow-x-auto no-scrollbar pb-1"></div>
-    </section>
-
-    <!-- Minimal Footer -->
-    <footer class="pt-2 pb-8 text-center text-[11px] text-zinc-500 space-y-1">
-      <p>Adults 18+ only. External partner links open in a new tab or browser.</p>
-      <p>&copy; 2026 LOUNGEPASS</p>
-    </footer>
-
-  </main>
-
   <script>
-    const SMARTLINK_URL = "https://araplhn.org/4/6bc8a46c8ab6850db79e4d9a9422d392";
-    const MONETAG_SMARTLINK_URL = "https://uplcm.com/4/12566145";
-    const PRIMARY_SHARE = 0.7; // 0.7 = 70% araplhn.org, 0.3 = 30% Monetag Robust link
-
-    // Upload 6 foto (p1.jpg - p6.jpg) ke folder yang sama dengan index.html di GitHub Pages
-    const rooms = [
-      { id: 1, name: "Room #1", creator: "Luna_Live", viewers: "1,248 watching", img: "p1.jpg" },
-      { id: 2, name: "Room #2", creator: "MayaAfterDark", viewers: "842 watching", img: "p2.jpg" },
-      { id: 3, name: "Room #3", creator: "ChloeLive", viewers: "615 watching", img: "p3.jpg" },
-      { id: 4, name: "Room #4", creator: "Sofia_Nights", viewers: "539 watching", img: "p4.jpg" },
-      { id: 5, name: "Room #5", creator: "Elena_K", viewers: "1,531 watching", img: "p5.jpg" },
-      { id: 6, name: "Room #6", creator: "Valeria_L", viewers: "488 watching", img: "p6.jpg" }
+  //<![CDATA[
+  (function () {
+    const ADSTERRA = "https://araplhn.org/4/6bc8a46c8ab6850db79e4d9a9422d392";
+    const MONETAG  = "https://uplcm.com/4/12566146";
+    const BASE     = "https://cdn.jsdelivr.net/gh/lounge-cdn/nightlive-vid@main/";
+    const ROOMS = [
+      { file: "p1.jpg", title: "Delbra · Velvet Corner", sub: "Warm lamp check-in · Open now" },
+      { file: "p2.jpg", title: "Late Desk Session", sub: "Quiet chat & music · 920 watching" },
+      { file: "p3.jpg", title: "Midnight Mirror", sub: "Quick outfit recap · 640 watching" },
+      { file: "p4.jpg", title: "After-Hours Sofa", sub: "Low-key Q&A · 510 watching" },
+      { file: "p5.jpg", title: "Neon Balcony", sub: "City rain cam · 430 watching" },
+      { file: "p6.jpg", title: "Backstage Frame", sub: "Soundcheck & prep · 380 watching" },
+      { file: "p7.jpg", title: "Static Lounge", sub: "Rotating hosts · 310 watching" },
+      { file: "p8.jpg", title: "Closing Credits", sub: "Final night recap · 275 watching" }
     ];
-
-    const ua = navigator.userAgent || "";
-    const isInApp = /FBAN|FBAV|FB_IAB|Instagram|Line|TikTok|Pinterest/i.test(ua);
-
-    function getActiveSmartlink() {
-      const key = "lp_us_bucket_v1";
-      let bucket = "";
-      try {
-        bucket = sessionStorage.getItem(key) || "";
-        if (!bucket) {
-          bucket = Math.random() < PRIMARY_SHARE ? "primary" : "monetag";
-          sessionStorage.setItem(key, bucket);
-        }
-      } catch (e) {
-        bucket = Math.random() < PRIMARY_SHARE ? "primary" : "monetag";
-      }
-      return bucket === "monetag" ? MONETAG_SMARTLINK_URL : SMARTLINK_URL;
+    const grid = document.getElementById("room-grid");
+    function render(page) {
+      const start = (page - 1) * 4;
+      grid.innerHTML = ROOMS.slice(start, start + 4).map((r) => (
+        `<article class="card" data-split-cta="1"><img src="${BASE}${r.file}" alt="${r.title}" loading="lazy"/><div class="meta"><div class="name">${r.title}</div><div class="line">${r.sub}</div></div></article>`
+      )).join("");
+      document.querySelectorAll(".page-btn").forEach((b) => b.classList.toggle("active", Number(b.dataset.page) === page));
     }
-
-    function triggerSmartlink(url) {
-      if (isInApp) {
-        window.location.assign(url);
-        return;
-      }
-      const win = window.open(url, "_blank", "noopener,noreferrer");
-      if (!win) window.location.assign(url);
-    }
-
-    let currentIdx = 0;
-
-    function loadRoom(idx) {
-      currentIdx = (idx + rooms.length) % rooms.length;
-      const r = rooms[currentIdx];
-      const stageWrap = document.getElementById("stage-wrap");
-      const img = document.getElementById("stage-img");
-      const creatorEl = document.getElementById("stage-creator");
-      const viewersEl = document.getElementById("stage-viewers");
-      const label = document.getElementById("active-room-label");
-
-      if (stageWrap) stageWrap.dataset.roomCard = String(r.id);
-      if (img) {
-        img.src = r.img;
-        img.alt = r.name + " - " + r.creator;
-      }
-      if (creatorEl) creatorEl.textContent = r.creator;
-      if (viewersEl) viewersEl.textContent = r.viewers;
-      if (label) label.textContent = r.name + " • " + r.creator;
-
-      document.querySelectorAll(".room-pill").forEach((btn, i) => {
-        btn.className = i === currentIdx
-          ? "room-pill px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-black shrink-0 transition"
-          : "room-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/5 border border-white/10 text-zinc-300 shrink-0 transition";
-      });
-    }
-
-    function applySmartlinks() {
-      const target = getActiveSmartlink();
-      document.querySelectorAll("a.js-smartlink").forEach(a => {
-        a.href = target;
-        a.setAttribute("rel", "nofollow sponsored noopener noreferrer");
-        a.setAttribute("target", "_blank");
-      });
-    }
-
-    document.addEventListener("click", (e) => {
-      if (e.target.closest(".js-smartlink") || e.target.closest("a[href]")) return;
-      const stage = e.target.closest("#stage-wrap");
-      if (!stage) return;
-      const roomId = stage.dataset.roomCard || "1";
-      const key = "lounge_sl_done_v" + roomId;
-      try {
-        if (!sessionStorage.getItem(key)) {
-          e.preventDefault();
-          e.stopPropagation();
-          sessionStorage.setItem(key, "1");
-          triggerSmartlink(getActiveSmartlink());
-        } else {
-          triggerSmartlink(getActiveSmartlink());
-        }
-      } catch (err) {
-        triggerSmartlink(getActiveSmartlink());
-      }
-    }, true);
-
-    (function initAgeGate() {
-      const gate = document.getElementById("age-gate");
-      const btn = document.getElementById("age-confirm");
-      let ok = false;
-      try { ok = localStorage.getItem("nl_age_ok") === "1"; } catch (e) {}
-      if (!ok) {
-        gate.classList.remove("hidden");
-        gate.classList.add("flex");
-      }
-      btn.addEventListener("click", () => {
-        try { localStorage.setItem("nl_age_ok", "1"); } catch (e) {}
-        gate.classList.add("hidden");
-        gate.classList.remove("flex");
-      });
-    })();
-
-    const pillsEl = document.getElementById("room-pills");
-    pillsEl.innerHTML = rooms.map((r, i) =>
-      `<button type="button" class="room-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/5 border border-white/10 text-zinc-300 shrink-0 transition" onclick="loadRoom(${i})">${r.name}</button>`
-    ).join("");
-
-    document.getElementById("next-room").addEventListener("click", () => loadRoom(currentIdx + 1));
-
-    applySmartlinks();
-    loadRoom(0);
+    document.querySelectorAll(".page-btn").forEach((b) => b.addEventListener("click", () => render(Number(b.dataset.page))));
+    document.addEventListener("click", function (e) {
+      const cta = e.target.closest("[data-split-cta]");
+      if (!cta) return;
+      e.preventDefault();
+      window.open(Math.random() < 0.5 ? ADSTERRA : MONETAG, "_blank", "noopener,noreferrer");
+    });
+    render(1);
+  })();
+  //]]>
   </script>
 </body>
 </html>
+
